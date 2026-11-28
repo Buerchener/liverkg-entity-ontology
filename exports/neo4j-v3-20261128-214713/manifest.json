@@ -1,0 +1,70 @@
+{
+  "database": "neo4j",
+  "software": "Neo4j Community 5.26.34",
+  "format": "native Neo4j database dump",
+  "file": "neo4j.dump",
+  "bytes": 22915289,
+  "sha256": "d6ccdb4121e940359e2342273c45aee425336b244ba99dcf1ccb7f4e1956fdfc",
+  "created_at": "2026-11-28T21:47:13+08:00",
+  "source_corpus_articles": 1964,
+  "scope_exclusion": {
+    "pmid": "41977227",
+    "reason": "Study evaluates dermal fibrosis and skin irradiation models.",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41977227/"
+  },
+  "supplemental_batch": {
+    "id": "codex-v3-final-coverage",
+    "counts": {
+      "articles": 6,
+      "concepts": 23,
+      "is_a": 18,
+      "mentions": 30,
+      "relations": 3,
+      "evidence": 3,
+      "same_as": 8,
+      "review_relations_not_loaded": 0
+    },
+    "pmids": [
+      "41761974",
+      "41973766",
+      "41974037",
+      "41976162",
+      "41977131",
+      "41977192"
+    ],
+    "titles_recovered_from_pubmed": [
+      "41976162",
+      "41977192"
+    ]
+  },
+  "backbone_snapshot_id": "b8f4cb508237f1f8a1a4d31ddba0ff9f612b4ab0ff4676883b90f60e0e7383b6",
+  "quality_revision": {
+    "mention_text_corrections": 643,
+    "evidence_span_corrections": 1,
+    "demoted": 9,
+    "recovered": 9,
+    "hierarchy_removed": 3,
+    "hierarchy_added": 3,
+    "duplicate_evidence": 1
+  },
+  "graph": {
+    "nodes": 37332,
+    "relationships": 100994,
+    "articles": 1963,
+    "concepts": 14374,
+    "backbone_nodes": 4784,
+    "backbone_relationships": 46812,
+    "literature_auto_relations": 70,
+    "literature_evidence": 70,
+    "mentions": 16067,
+    "concept_hierarchy": 13181,
+    "v3_concept_links": 2804,
+    "audited_runs": 74
+  },
+  "verification": {
+    "database_load": "passed",
+    "neo4j_consistency_check": "passed",
+    "restored_graph_matches_live": true,
+    "audited_runs": 74
+  }
+}
